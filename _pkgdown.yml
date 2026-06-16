@@ -1,0 +1,40 @@
+# TODO: set this to your published pkgdown site, e.g.
+# https://<user>.github.io/jirar
+url: https://example.github.io/jirar
+
+template:
+  bootstrap: 5
+
+reference:
+- title: Connect
+  desc: Create and manage connections to a Jira instance.
+  contents:
+  - jira_connect
+  - jira_connection
+  - jira_get_connection
+
+- title: Issues
+  desc: Query issues with the Jira Query Language (JQL).
+  contents:
+  - jira_issues
+  - jira_count_issues
+  - jira_default_fields
+
+- title: Projects and metadata
+  desc: Discover projects, fields and instance details.
+  contents:
+  - jira_projects
+  - jira_fields
+  - jira_server_info
+  - jira_myself
+
+- title: Dashboards, permissions and groups
+  contents:
+  - jira_dashboards
+  - jira_permissions
+  - jira_my_permissions
+  - jira_groups
+
+- title: package
+  contents:
+  - jirar-package

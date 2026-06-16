@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(R --version)",
+      "Bash(Rscript --version)",
+      "Bash(Rscript -e 'for \\(p in c\\(\"devtools\",\"usethis\",\"roxygen2\",\"testthat\",\"httr2\",\"cli\",\"rlang\",\"tibble\",\"pkgdown\",\"jsonlite\",\"air\"\\)\\) cat\\(p, \":\", as.character\\(requireNamespace\\(p, quietly=TRUE\\)\\), \"\\\\n\"\\)')",
+      "Bash(air --version)",
+      "WebFetch(domain:matbmeijer.github.io)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebSearch",
+      "WebFetch(domain:developer.atlassian.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:support.atlassian.com)",
+      "WebFetch(domain:rdrr.io)",
+      "WebFetch(domain:confluence.atlassian.com)",
+      "WebFetch(domain:docs.atlassian.com)",
+      "WebFetch(domain:community.developer.atlassian.com)",
+      "WebFetch(domain:dac-static.atlassian.com)",
+      "WebFetch(domain:community.atlassian.com)",
+      "WebFetch(domain:docs.adaptavist.com)",
+      "WebFetch(domain:krevt8mwkh.apidog.io)",
+      "WebFetch(domain:mrrefactoring.github.io)"
+    ]
+  }
+}

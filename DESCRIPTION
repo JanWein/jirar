@@ -1,0 +1,34 @@
+Package: jirar
+Title: Modern R Client for the Jira REST API
+Version: 0.0.0.9000
+Authors@R: 
+    person("Jan-Hendrik", "Weinert", , "jan-hendrik.weinert@viridium-gruppe.com", role = c("aut", "cre"))
+Description: A modern, tidy interface to the Jira REST API for both Jira
+    Cloud and Jira Server / Data Center. Authenticate once, query issues
+    with the Jira Query Language (JQL), and retrieve projects, fields,
+    dashboards and more as tibbles. Built on 'httr2' with automatic
+    pagination, informative errors and support for API tokens and personal
+    access tokens.
+License: MIT + file LICENSE
+URL: https://example.github.io/jirar
+Encoding: UTF-8
+Language: en-US
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Suggests:
+    dplyr,
+    jsonlite,
+    knitr,
+    rmarkdown,
+    spelling,
+    testthat (>= 3.0.0),
+    withr
+Config/testthat/edition: 3
+Imports:
+    cli,
+    httr2 (>= 1.0.0),
+    rlang,
+    tibble,
+    vctrs
+Depends: 
+    R (>= 4.1)
