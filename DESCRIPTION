@@ -1,8 +1,8 @@
 Package: jirar
 Title: Modern R Client for the Jira REST API
-Version: 0.0.0.9000
+Version: 0.1.0
 Authors@R: 
-    person("Jan-Hendrik", "Weinert", , "jan-hendrik.weinert@viridium-gruppe.com", role = c("aut", "cre"))
+    person("Jan-Hendrik", "Weinert", , "janhendrikweinert@gmail.com", role = c("aut", "cre"))
 Description: A modern, tidy interface to the Jira REST API for both Jira
     Cloud and Jira Server / Data Center. Authenticate once, query issues
     with the Jira Query Language (JQL), and retrieve projects, fields,
@@ -10,7 +10,9 @@ Description: A modern, tidy interface to the Jira REST API for both Jira
     pagination, informative errors and support for API tokens and personal
     access tokens.
 License: MIT + file LICENSE
-URL: https://example.github.io/jirar
+URL: https://github.com/JanWein/jirar,
+    https://JanWein.github.io/jirar
+BugReports: https://github.com/JanWein/jirar/issues
 Encoding: UTF-8
 Language: en-US
 Roxygen: list(markdown = TRUE)

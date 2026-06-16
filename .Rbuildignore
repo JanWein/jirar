@@ -1,7 +1,12 @@
+^\.github$
+^\.posit$
+^\.git.*
 ^LICENSE\.md$
 ^_pkgdown\.yml$
 ^docs$
 ^pkgdown$
+^\.vscode$
 ^\.claude$
-^\.github$
-^README\.Rmd$
+^Makefile$
+^\.prettierignore$
+^README\.md$

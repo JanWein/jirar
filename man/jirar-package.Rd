@@ -6,21 +6,25 @@
 \alias{jirar-package}
 \title{jirar: Modern R Client for the Jira REST API}
 \description{
-A modern, tidy interface to the Jira REST API for both Jira Cloud and Jira Server / Data Center. Authenticate once, query issues with the Jira Query Language (JQL), and retrieve projects, fields, dashboards and more as tibbles. Built on 'httr2' with automatic pagination, informative errors and support for API tokens and personal access tokens.
+A modern, tidy interface to the Jira REST API for both Jira Cloud and Jira
+Server / Data Center. Authenticate once, query issues with the Jira Query
+Language (JQL), and retrieve projects, fields, dashboards and more as
+tibbles. Built on httr2 with automatic pagination, informative errors and
+support for API tokens and personal access tokens.
 }
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://example.github.io/jirar}
+\item \href{https://github.com/JanWein/jirar}{GitHub repository}
+\item \href{https://JanWein.github.io/jirar}{Documentation}
 }
-
 }
 \author{
-\strong{Maintainer}: Jan-Hendrik Weinert \email{jan-hendrik.weinert@viridium-gruppe.com}
+\strong{Maintainer}: Jan-Hendrik Weinert \email{janhendrikweinert@gmail.com}
 
 Authors:
 \itemize{
-  \item Jan-Hendrik Weinert \email{jan-hendrik.weinert@viridium-gruppe.com}
+  \item Jan-Hendrik Weinert \email{janhendrikweinert@gmail.com}
 }
 
 }

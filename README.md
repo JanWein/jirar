@@ -1,4 +1,4 @@
-# jirar <a href="https://github.com/"><img src="man/figures/logo.png" align="right" height="120" alt="" /></a>
+# jirar <a href="https://github.com/JanWein/jirar"><img src="man/figures/logo.png" align="right" height="120" alt="" /></a>
 
 <!-- badges: start -->
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
