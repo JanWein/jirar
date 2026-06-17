@@ -10,8 +10,7 @@ Description: A modern, tidy interface to the Jira REST API for both Jira
     pagination, informative errors and support for API tokens and personal
     access tokens.
 License: MIT + file LICENSE
-URL: https://github.com/JanWein/jirar,
-    https://JanWein.github.io/jirar
+URL: https://github.com/JanWein/jirar
 BugReports: https://github.com/JanWein/jirar/issues
 Encoding: UTF-8
 Language: en-US
