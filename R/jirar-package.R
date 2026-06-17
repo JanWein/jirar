@@ -8,7 +8,6 @@
 #' @seealso
 #' Useful links:
 #' - [GitHub repository](https://github.com/JanWein/jirar)
-#' - [Documentation](https://JanWein.github.io/jirar)
 #'
 #' @keywords internal
 #' @importFrom rlang %||%

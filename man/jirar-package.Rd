@@ -16,7 +16,6 @@ support for API tokens and personal access tokens.
 Useful links:
 \itemize{
 \item \href{https://github.com/JanWein/jirar}{GitHub repository}
-\item \href{https://JanWein.github.io/jirar}{Documentation}
 }
 }
 \author{
